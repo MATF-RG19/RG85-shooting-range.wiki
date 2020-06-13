@@ -2,7 +2,7 @@
 
 1) Napravljena skica prostora u kojem ce se iscrtati okruzenje.
 
-[[https://github.com/MATF-RG19/RG85-shooting-range/Screenshots/1.png]]
+![](https://github.com/MATF-RG19/RG85-shooting-range/Screenshots/1.png)
 
 2) Implementirano pomeranje nisana po zidu.
 
